@@ -1,0 +1,52 @@
+{
+  "securityGroups": [
+    {
+      "id": "sg-1234", 
+      "inbounds": [
+        {
+          "protocol": "tcp", 
+          "port": "ALL", 
+          "userIdGroupPairs": [
+            {
+              "groupId": "sg-1234", 
+              "userId": "5678", 
+              "description": "For glue", 
+              "FirewallOpenMapping": "X"
+            }
+          ]
+        }
+      ], 
+      "outbounds": [
+        {
+          "protocol": "tcp", 
+          "port": "ALL", 
+          "userIdGroupPairs": [
+            {
+              "groupId": "sg-1234", 
+              "userId": "5678", 
+              "description": "For glue", 
+              "FirewallOpenMapping": "X"
+            }
+          ]
+        }
+      ]
+    }, 
+    {
+      "id": "sg-76498d13", 
+      "name": "SG-NAME", 
+      "inbounds": [
+        {
+          "protocol": "ALL", 
+          "port": "ALL", 
+          "ipRanges": [
+            {
+              "cidrIp": "x.x.x.x/32", 
+              "description": "[SEC_GW] ABC", 
+              "FirewallOpenMapping": "X"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
